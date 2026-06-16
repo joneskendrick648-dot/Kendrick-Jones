@@ -1,0 +1,6 @@
+{
+  "name": "Daily Cardology",
+  "description": "An esoteric grimoire and daily card reading applet. Discover your birth card, track your current planetary period, and draw a daily card for alchemical guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
